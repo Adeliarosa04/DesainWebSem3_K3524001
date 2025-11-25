@@ -1,0 +1,36 @@
+body {
+  background-color: #faf8f5;
+  font-family: Arial, sans-serif;
+  margin: 40px;
+  line-height: 1.6;
+  color: #222;
+}
+
+h2 {
+  text-align: left;
+  color: #000;
+}
+
+p {
+  text-align: justify;
+  max-width: 900px;
+}
+
+.highlight {
+  color: red;
+  background-color: yellow;
+  font-weight: bold;
+}
+
+button {
+  background-color: #fff;
+  border: 1px solid #333;
+  border-radius: 4px;
+  padding: 6px 12px;
+  margin-top: 10px;
+  cursor: pointer;
+}
+
+button:hover {
+  background-color: #f2f2f2;
+}
